@@ -1,0 +1,35 @@
+# Discord-Minecraft-Verbindung einrichten
+
+Um auf dem Survival-Server spielen zu können, benötigst du keine klassische Whitelist mehr.
+Stattdessen ist eine **aktive Verbindung zwischen deinem Discord- und Minecraft-Account**
+erforderlich.
+
+## Schritt-für-Schritt-Anleitung {id="discord-minecraft-link-step-by-step"}
+
+1. **Discord beitreten:** Stelle sicher, dass du Mitglied auf unserem [Discord-Server](%dc_link%)
+   bist.
+2. **Accounts verknüpfen:** Öffne
+   die [Account-Verwaltung](https://auth.castcrafter.de/account?tab=accounts) und melde dich an.
+3. **Discord und Minecraft verbinden:** Verknüpfe dort deinen Discord-Account und deinen
+   Minecraft-Account.
+4. **Server betreten:** Sobald beide Accounts erfolgreich miteinander verbunden sind, kannst du den
+   Survival-Server direkt betreten.
+
+## Verbindungsstatus prüfen {id="connection-status"}
+
+Ob dein Account für den Survival-Server freigeschaltet ist, kannst du jederzeit im Kanal [
+**%ticket_channel_display%**](%tickets_channel%) über den Button **„Whitelist überprüfen“**
+einsehen.
+
+## Weitere Hinweise {id="additional-connection-info"}
+
+Die Verbindung zwischen deinem Discord- und Minecraft-Account ist Voraussetzung für den Zugriff auf
+den Survival-Server.\
+Dadurch können wir deinen Account eindeutig zuordnen und dir bei Problemen oder Support-Anfragen
+schneller helfen.
+
+> Wenn du den **Discord-Server verlässt** oder die Verbindung zwischen deinem Discord- und
+> Minecraft-Account nicht mehr besteht, wird dein Zugriff auf den Survival-Server **automatisch
+> gesperrt**.
+>
+> {style="note" title="Discord-Verbindung als Voraussetzung für den Survival-Server"}
