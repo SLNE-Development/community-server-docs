@@ -1,19 +1,13 @@
+
 # Besonderheiten
 
-<tldr>
-    <p>Villager sind deaktiviert, um das Gleichgewicht der Economy zu erhalten.</p>
-    <p>Totems können durch Fischen erhalten werden, auch wenn die Villager deaktiviert sind.</p>
-</tldr>
-
-
-<deflist collapsible="true" default-state="collapsed">
-<def title="Keine Villager" id="no-villagers">
+## Keine Villager {id="no-villagers"}
 
 Villager sind einfach ausgedrückt „zu OP“ für eine funktionierende Economy.
 Würden wir Villager aktivieren, würden die meisten Items zu schnell an Wert verlieren.
 Durch das Deaktivieren von Villagern wird vor allem der Wert von Eisen, Enchantments im Allgemeinen aber auch Mending,
 Totems und anderen Items vor einem massiven Verfall bewahrt.
-\
+
 Auf dem alten Server wurden aufgrund der massenhaft von Villagern erschaffenen Items viele Neulinge
 direkt ins Endgame befördert, indem sie „Endgame“-Items geschenkt bekommen haben.
 Im Nether gab es Kisten, die kostenlos Totems verteilt haben und Spieler somit direkt in den „Godmode“ versetzt
@@ -22,38 +16,25 @@ Spielern fördern möchten. Somit ist das zwar ein extremer, aber notwendiger Ei
 Vanilla-Mechanik.
 
 > Um die Möglichkeit zu bewahren, trotz deaktivierter Villager an Totems zu kommen, ist
-> es nun möglich, diese ebenfalls wie Mending durch Fischen zu erhalten.
->
-{style="note"}
+> es nun möglich, diese ebenfalls wie Mending **durch Fischen** zu erhalten.
+> 
+{style="tip"}
 
-</def>
-
-<def title="Sprachchat" id="voice-mod">
+## Sprachchat {id="voice-mod"}
 
 Der Server unterstützt offiziell einen Sprachchat. Dieser wird nicht benötigt, um auf dem Server zu
 spielen, bietet interessierten Spielern aber die Möglichkeit, mit anderen Spielern im Spiel zu
 sprechen, wenn diese die Modifikation ebenfalls installiert haben.
 
-<tabs>
-<tab title="CurseForge" group-key="mod-launcher-curse-forge">
-
-[Simple Voice Chat Download](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat)
-</tab>
-<tab title="Modrinth" group-key="mod-launcher-modrinth">
-
-[Simple Voice Chat Download](https://modrinth.com/plugin/simple-voice-chat)
-</tab>
-</tabs>
-
-</def>
-</deflist>
-
+**Simple Voice Chat Download:**\
+[Modrinth](https://modrinth.com/plugin/simple-voice-chat)\
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat)
 
 <seealso style="cards">
     <category ref="spotlight">
-        <a href="survival-events.md" summary="Auf dem Server finden auch regelmäßig Events statt. 
+        <a href="survival-events.md" summary="Auf dem Server finden auch regelmäßig Events statt.
         Hier findest du alle Informationen dazu."/>
         <a href="changed-vanilla-mechanics.md" summary="Auf dem Server wurden einige Vanilla-Mechaniken geändert
-        wie z. B. das Mobcap. Weitere Informationen findest du hier."/>
+        wie z. B. das Mobcap. Weitere Informationen findest du hier."/>
     </category>
 </seealso>
