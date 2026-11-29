@@ -59,8 +59,8 @@ Die Livestream-Status-Anzeige ermöglicht es, den Live-Status der Spieler server
 Sobald ein verknüpfter Twitch-Account live ist, wird dies durch einen roten Punkt hinter dem Namen sowohl
 in der Spielerliste als auch im Nametag im Spiel angezeigt.
 
-![Spieler ohne aktiven Livestream](livestream-display-player-not-streaming.png)
-![Spieler mit aktivem Livestream](livestream-display-player-streaming.png)
+![Spieler ohne aktiven Livestream](livestream-display-player-not-streaming.png){style="block"}
+![Spieler mit aktivem Livestream](livestream-display-player-streaming.png){style="block"}
 
 Der Minecraft-Account muss mit dem Twitch-Account über `/link twitch` verknüpft sein.
 {id="livestream-display-warning"}
