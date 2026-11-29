@@ -1,16 +1,16 @@
+
 # Übersicht der Teammitglieder
 
 Diese Liste zeigt alle Teammitglieder, die den Server auf vielfältige Weise unterstützen.
 Ohne ihr Engagement wäre der Server nicht das, was er heute ist.
 
-| Rang                                | Mitglieder                                                                                                                                                                    |
-|-------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![Administrator](admin.png)         | <ul><li>`CastCrafter`</li><li>`Keviro`</li><li>`NotAmmo`</li><li>`Twisti_Twixi`</li></ul>                                                                                     |
-| ![Management](management.png)       | <ul><li>`RicTheCraft`</li></ul>                                                                                                                            |
-| ![Entwickler](developer.png)        | <ul><li>`ProxyFyy`</li><li>`xapfeltortexp`</li></ul>                                                                                                  |
-| ![Moderator](moderation.png)        | <ul><li>`Alex_mhr`</li><li>`Cookiiieee`</li><li>`Laluck98`</li><li>`MikeyLLP`</li><li>`Pingius2031`</li><li>`Qwoxelias`</li><li>`Timonso`</li><li>`xX_Monster`</li></ul>    |
-| ![Supporter](support.png)           | <ul><li>`Bizarom10`</li><li>`bringeis1`</li><li>`_Danilo`</li><li>`Dorlino_`</li><li>`EinePapiertonne`</li><li>`_Gonik`</li><li>`Schniekenike`</li><li>`Sherly_`</li></ul> |
-| ![Designer](designer.png)           | <ul><li>`Kyloschmeilo`</li><li>`lissj`</li></ul>                                                                                                                              |
-| ![Builder](builder.png)             | <ul><li>`Arsitekk`</li><li>`colerfull`</li><li>`Konstantin_S`</li><li>`PEKK29`</li><li>`TatatuckRenegade`</li></ul>                                                                                |
-| ![Community Manager](community.png) | <ul><li>`Floweryalina`</li><li>`_Satar_`</li></ul>                                                                                                 |
-
+| Rang | Mitglieder |
+|---|---|
+| [![Administrator](admin.png)](rank-list-overview.md#admin) | `CastCrafter` `Keviro` `NotAmmo` `Twisti_Twixi` |
+| [![Management](management.png)](rank-list-overview.md#management) | `RicTheCraft` |
+| [![Entwickler](developer.png)](rank-list-overview.md#developer) | `ProxyFyy` `xapfeltortexp` `Timonso`|
+| [![Moderator](moderation.png)](rank-list-overview.md#moderator) | `Alex_mhr` `Cookiiieee` `Laluck98` `MikeyLLP` `Pingius2031` `Qwoxelias` `Timonso` `xX_Monster` |
+| [![Supporter](support.png)](rank-list-overview.md#supporter) | `Bizarom10` `bringeis1` `_Danilo` `Dorlino_` `EinePapiertonne` `_Gonik` `Schniekenike` `Sherly_` |
+| [![Designer](designer.png)](rank-list-overview.md#designer) | `Kyloschmeilo` `lissj` |
+| [![Builder](builder.png)](rank-list-overview.md#builder) | `Arsitekk` `colerfull` `Konstantin_S` `PEKK29` `TatatuckRenegade` |
+| [![Community Manager](community.png)](rank-list-overview.md#community-manager) | `Floweryalina` `_Satar_` |
