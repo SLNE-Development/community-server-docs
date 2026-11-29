@@ -98,7 +98,7 @@ Du hast Probleme mit dem Chat, Nachrichten werden nicht gesendet, oder du erhäl
    Schließen des Launchers reicht möglicherweise nicht aus.
 
 9. **Gespeicherte Anmeldedaten löschen:** Sollte das Problem weiterhin bestehen, schließe den
-   Minecraft-Launcher vollständig. Öffne unter Windows den Ordner <path>%appdata%\.minecraft</path> und lösche
+   Minecraft-Launcher vollständig. Öffne unter Windows den Ordner <path>%\appdata%\.minecraft</path> und lösche
    die Datei `launcher_accounts.json`. Starte den Launcher anschließend neu und melde dich erneut
    mit deinem Microsoft-Konto an.
 
