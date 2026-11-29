@@ -1,4 +1,11 @@
+
 # Wie kannst du dem Netzwerk beitreten?
+
+Du erreichst das Netzwerk unter der IP: `%server_ip%`
+
+> Sobald du das Netzwerk betrittst, akzeptierst du automatisch unser [Regelwerk](rules.md "%click-more-info%").
+>
+{style="note"}
 
 Sobald du das Netzwerk betrittst, findest du dich in der **Lobby** wieder.
 Diese kann auch von anderen Servern aus jederzeit über den Befehl `/hub` erreicht werden.
@@ -8,57 +15,49 @@ Diese kann auch von anderen Servern aus jederzeit über den Befehl `/hub` erreic
 In der Lobby kannst du über den **Kompass** in deinem Inventar verschiedene Unterserver auswählen:
 
 <tabs>
+
 <tab title="Survival-Server" id="survival">
 
-<deflist>
-<def title="Beschreibung des Survival-Servers" id="survival-server-description">
+Der [Survival-Server](survival-server.topic "Klicke für weitere Informationen zum Survival-Server!") ist der Hauptserver des Community-Servers.
+Hier kannst du mit anderen Spielern zusammenspielen, bauen und handeln.
 
-Der [Survival-Server](survival-server.topic "Klicke für weitere Informationen zum Survival-Server!") ist der Hauptserver des Community-Servers. \
-Hier kannst du mit anderen Spielern zusammenspielen, bauen und handeln. \
-Auf dem Survival-Server gibt es allerdings auch ein paar kleine Änderungen, die das Vanilla-Gameplay etwas beeinflussen. \
+Auf dem Survival-Server gibt es allerdings auch ein paar kleine Änderungen, die das Vanilla-Gameplay etwas beeinflussen.
 Diese Änderungen sind in der
 Kategorie [Besonderheiten](specials.md "Klicke, um dir die veränderten Vanilla-Mechaniken anzusehen!") aufgelistet.
-</def>
+{id="survival-server-description"}
 
-<def title="Anforderungen für den Survival-Server" id="survival-dependencies">
+**Anforderungen für den Survival-Server**
+{id="survival-dependencies"}
 
 Um auf dem Survival-Server zu spielen, müssen folgende Bedingungen erfüllt sein:
-* **Version:** [Java-Edition](https://de.minecraft.wiki/w/Java_Edition) [%required_game_version%](%required_game_version_link%).
-* **Discord:** Ein aktiver Discord-Account ist zwingend erforderlich.
-* **Minecraft-Discord-Verbindung:** Du musst eine aktive [Minecraft-Discord-Verbindung](survival-server-whitelist.md "%click-more-info%") haben.
+
+- **Version:** [Java-Edition](https://de.minecraft.wiki/w/Java_Edition) [%required_game_version%](%required_game_version_link%).
+- **Discord:** Ein aktiver Discord-Account ist zwingend erforderlich.
+- **Minecraft-Discord-Verbindung:** Du musst eine aktive [Minecraft-Discord-Verbindung](survival-server-whitelist.md "%click-more-info%") haben.
 
 Weitere Informationen zur Whitelist erfährst du [hier](survival-server-whitelist.md "%click-more-info%").
-</def>
-</deflist>
 
 </tab>
+
 <tab title="Event-Server" id="events">
 
-<deflist>
-<def title="Beschreibung des Event-Servers" id="event-server-description">
-
-Auf dem [Event-Server](event-server.topic "%click-more-info%") finden regelmäßig Events
-statt.
+Auf dem [Event-Server](event-server.topic "%click-more-info%") finden regelmäßig Events statt.
 Diese werden von CastCrafter auf [Twitch](%twitch_cast%) gestreamt.
 Zusätzlich werden Videos auf [YouTube](%youtube_cast%) veröffentlicht.
+
 Die Events werden frühzeitig im Livestream und im [Discord](%dc_link%)
 unter [%com_updates_channel_display%](%com_updates_channel%) angekündigt.
+{id="event-server-description"}
 
-</def>
-<def title="Anforderungen für den Event-Server" id="event-dependencies">
+**Anforderungen für den Event-Server**
+{id="event-dependencies"}
 
-Für die Teilnahme an Events gibt es **keine besonderen Voraussetzungen**.\
-Sollten spezifische Anforderungen gelten, werden diese in der Event-Übersicht unter dem Reiter [Events](survival-events.md "%click-more-info%") aufgeführt.
+Für die Teilnahme an Events gibt es **keine besonderen Voraussetzungen**.
+Sollten spezifische Anforderungen gelten, werden diese in der Event-Übersicht unter dem Reiter
+[Events](survival-events.md "%click-more-info%") aufgeführt.
 
 Wie du an einem Event teilnimmst, erfährst du [hier](how-to-take-part-in-an-event.md "%click-more-info%").
 
-</def>
-</deflist>
 </tab>
+
 </tabs>
-
-Du erreichst das Netzwerk unter der IP: `%server_ip%`
-
-> Sobald du das Netzwerk betrittst, akzeptierst du automatisch unser [Regelwerk](rules.md "%click-more-info%").
->
-{style="note"}
