@@ -24,3 +24,9 @@ Hierfür wurde folgendes Rezept hinzugefügt:
 >
 {style="tip" title="Neuen Shop erstellen"}
 
+> - Eine Shop-Chest kann nur der Spieler abbauen, der sie platziert hat. Dafür musst du schleichen
+>   (<shortcut>Shift + Klick</shortcut>).
+> - Über eine Shop-Chest kannst du Items einlagern, aber keine Items auslagern.
+>
+{style="note"}
+

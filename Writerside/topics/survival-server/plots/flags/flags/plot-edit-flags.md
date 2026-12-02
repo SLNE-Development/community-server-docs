@@ -36,7 +36,9 @@
 | Gegenstandsrahmen drehen | Legt fest, ob fremde Spieler Gegenstände in Rahmen drehen dürfen.                                | Mitglieder     |
 | Amboss benutzen          | Legt fest, ob fremde Spieler einen Amboss benutzen dürfen.                                       | Mitglieder     |
 | Tropfblatt-Nutzung       | Legt fest, ob fremde Spieler große Tropfblätter auslösen dürfen.                                 | Mitglieder     |
+| Kerzen                   | Legt fest, ob fremde Spieler Kerzen platzieren, abbauen und benutzen dürfen.                     | Mitglieder     |
 | Explosionsschaden        | Legt fest, ob Explosionen auf dem Grundstück Schaden verursachen dürfen.                         | Verboten       |
+| TNT-Schaden              | Legt fest, ob TNT auf dem Grundstück Schaden verursachen darf.                                   | Verboten       |
 | Enderman‑Griefing        | Legt fest, ob Endermänner Blöcke aufnehmen oder platzieren dürfen.                               | Verboten       |
 | Feuerausbreitung         | Legt fest, ob sich Feuer auf dem Grundstück natürlich ausbreiten darf.                           | Verboten       |
 | Blattverfall             | Legt fest, ob Blätter auf dem Grundstück natürlich verfallen dürfen.                             | Erlaubt        |
@@ -48,8 +50,10 @@
 | Sculk-Ausbreitung        | Legt fest, ob sich Sculk auf dem Grundstück ausbreiten oder wachsen darf.                        | Erlaubt        |
 | Pflanzenwachstum         | Legt fest, ob Nutzpflanzen auf dem Grundstück wachsen dürfen.                                    | Erlaubt        |
 | Korallenverblassen       | Legt fest, ob Korallen ohne Wasser ausbleichen dürfen.                                           | Erlaubt        |
+| Beton-Verfestigung       | Legt fest, ob sich Beton auf deinem Grundstück durch Wasser verfestigt.                          | Erlaubt        |
 | Schneegolem-Spuren       | Legt fest, ob Schneegolems Schneespuren auf dem Boden hinterlassen dürfen.                       | Erlaubt        |
 | Schneefall               | Legt fest, ob fallender Schnee Blöcke auf dem Grundstück bedecken darf.                          | Erlaubt        |
 | Schneeschmelze           | Legt fest, ob Schnee durch Licht oder Wärme schmelzen darf.                                      | Erlaubt        |
 | Eisbildung               | Legt fest, ob Wasser auf dem Grundstück zu Eis gefrieren darf.                                   | Erlaubt        |
 | Eisschmelze              | Legt fest, ob Eis durch Licht oder Wärme auf dem Grundstück schmelzen darf.                      | Erlaubt        |
+| Blockgravitation         | Legt fest, ob Blöcke auf dem Grundstück durch Gravitation fallen dürfen.                         | Erlaubt        |

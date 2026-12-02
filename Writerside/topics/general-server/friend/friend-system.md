@@ -1,5 +1,7 @@
 # Freundschaftssystem
 
+Statt `/friend` kannst du auch kurz `/f` schreiben.
+
 Das Freundschaftssystem ermöglicht es Spielern, direkt im Spiel Verbindungen zu knüpfen. Eine Freundschaft entsteht, sobald eine gesendete Anfrage vom anderen Spieler angenommen wird. Dadurch kannst du jederzeit erkennen, ob deine Freunde online sind.
 
 Beim Betreten einer Welt erhältst du im Chat eine Übersicht darüber, wie viele deiner Freunde sich aktuell dort befinden und ob noch offene Freundschaftsanfragen vorliegen. Zusätzlich wirst du benachrichtigt, sobald ein Freund deine Welt betritt oder verlässt.

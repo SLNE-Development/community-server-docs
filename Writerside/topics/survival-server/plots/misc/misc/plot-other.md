@@ -36,6 +36,24 @@ Diese Funktion lässt sich jedoch ein- oder ausschalten.
 
 </def>
 </deflist>
+
+<deflist>
+<def title="Grundstück verkaufen" id="plot-sell">
+
+Wenn du ein Grundstück nicht mehr brauchst, kannst du es verkaufen.
+
+1. Gib `/protect` im Chat ein und klicke auf **Meine Grundstücke**.
+2. Wähle das Grundstück aus, das du verkaufen möchtest.
+3. Klicke auf den **Smaragd** und bestätige den Verkauf mit **Verkaufen**.
+
+Du erhältst **65 %** des Kaufpreises zurück.
+
+> Der Verkauf kann nicht rückgängig gemacht werden.
+>
+{style="warning"}
+
+</def>
+</deflist>
 </tab>
 
 <tab title="Berechnung" id="plot-calculation">
@@ -50,7 +68,9 @@ $$
 Hierbei gilt:
 
 - `p(d)` ist der berechnete Preis pro Block.
-- `d` ist die Distanz vom Grundstück zum Spawn, gemessen in Blöcken.
+- `d` ist die Distanz vom Grundstück zum nächstgelegenen Spawn, gemessen in Blöcken.
+
+Im **Nether** kostet jeder Block das **Doppelte**.
 
 </def>
 </deflist>

@@ -14,6 +14,15 @@
 4. Wenn du die gewünschte Anzahl ausgewählt hast, bestätige den Kauf, indem du auf den **grünen Haken** rechts klickst. Die Güter werden direkt in dein Inventar gelegt.
 5. Wenn du den Vorgang abbrechen möchtest, drücke unten links auf den **roten Zurück-Button**, um zum vorherigen Fenster zurückzukehren.
 
+> In der Shop-Übersicht werden nur Shops angezeigt, die noch Items auf Lager haben.
+>
+{style="tip"}
+
+> Über `/shop` kannst du dir die Shops überall ansehen. Kaufen kannst du aber nur am Spawn oder über eine
+> [Shop-Chest](shop-chest.md).
+>
+{style="note"}
+
 > Stelle sicher, dass in deinem Inventar genug Platz ist. Andernfalls werden die Items neben dir fallen gelassen und können von anderen Spielern eingesammelt werden.
 >
 {style="note"}

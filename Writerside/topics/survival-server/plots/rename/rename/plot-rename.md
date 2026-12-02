@@ -14,9 +14,14 @@
    ![select rename](plot-rename.png) {border-effect="rounded" thumbnail="false" width="480"}
 
 4. Nun kannst du dein Grundstück beliebig umbenennen.\
-   Klicke auf **Suchen**, um den Vorgang zu beenden.
+   Klicke auf **Umbenennen**, um den Vorgang zu beenden.
    ![select name to rename](plot-rename-confirm.png) {border-effect="rounded" thumbnail="false" width="480"}
 
    > Beachte, dass der Name des Grundstücks nicht gegen das Regelwerk verstößt.
    >
    {style="warning"}
+
+> - Das Umbenennen kostet **2.500 CastCoins**.
+> - Der Name muss zwischen **3 und 22 Zeichen** lang sein.
+>
+{style="note"}

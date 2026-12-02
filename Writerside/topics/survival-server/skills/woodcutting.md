@@ -103,12 +103,12 @@ gesammelt haben musst.
 
 Hier findest du alle Belohnungen, die du auf den jeweiligen Skill-Leveln erhältst.
 
-| Level | Belohnung                         |
-|-------|-----------------------------------|
-| 10    | Eisenblock                        |
-| 20    | Trank mit Eile X                 |
-| 30    | Verzaubertes Buch mit Soulbound   |
-| 40    | Verzaubertes Buch mit Effizienz XI |
-| 50    | Verzaubertes Buch mit Effizienz XII |
+| Level | Belohnung                          |
+|-------|------------------------------------|
+| 10    | 16 Eisenblöcke                     |
+| 20    | Trank mit Eile X                   |
+| 30    | Verzaubertes Buch mit Soulbound    |
+| 40    | Verzaubertes Buch mit Effizienz VI |
+| 50    | Verzaubertes Buch mit Effizienz VII |
 
 ****
