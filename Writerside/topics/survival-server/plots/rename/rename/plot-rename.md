@@ -21,7 +21,7 @@
    >
    {style="warning"}
 
-> - Das Umbenennen kostet **2.500 CastCoins**.
+> - Das Umbenennen kostet **2.500 %main_currency%s**.
 > - Der Name muss zwischen **3 und 22 Zeichen** lang sein.
 >
 {style="note"}
