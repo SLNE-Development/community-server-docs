@@ -11,7 +11,8 @@
 2. Wähle nun das Grundstück aus, das du erweitern möchtest.
    ![select plot](plot-select-plot.png) {border-effect="rounded" thumbnail="false" width="480"}
 
-3. Klicke auf das **Schild, um das Grundstück zu erweitern**.
+3. Klicke auf das **Schild, um das Grundstück zu erweitern**.\
+   Dafür musst du dich auf dem Grundstück befinden, das du erweitern möchtest.
    ![expand plot](plot-expand-plot.png) {border-effect="rounded" thumbnail="false" width="480"}
 
 4. Jetzt kannst du wie beim [Erstellen des Grundstücks](plot-creation.md) die Redstone-Fackeln

@@ -20,7 +20,13 @@ Hierfür wurde folgendes Rezept hinzugefügt:
 >
 {style="tip"}
 
-> Du kannst auch einen [neuen Shop anlegen](shop-create.md "%click-more-info%"), indem du auf den **linken Block (+)** drückst.
+> Du kannst auch einen [neuen Shop anlegen](shop-create.md "%click-more-info%"), indem du auf das **grüne Plus (+)** links drückst.
 >
 {style="tip" title="Neuen Shop erstellen"}
+
+> - Eine Shop-Chest kann nur der Spieler abbauen, der sie platziert hat. Dafür musst du schleichen
+>   (<shortcut>Shift + Klick</shortcut>).
+> - Über eine Shop-Chest kannst du Items einlagern, aber keine Items auslagern.
+>
+{style="note"}
 

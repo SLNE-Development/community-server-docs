@@ -11,6 +11,12 @@
 Mitglieder einladen {id="invite-member"}
 : Mitglieder können mit dem Befehl `/clan invite <player>` in den Clan eingeladen werden.
 
+Einladung annehmen oder ablehnen {id="accept-deny-invite"}
+: Eine Einladung nimmst du mit `/clan accept <Clan>` an und lehnst sie mit `/clan deny <Clan>` ab.
+
+Einladungen blockieren {id="block-invites"}
+: Mit dem Befehl `/clan player settings invite <true|false>` legst du fest, ob du Clan-Einladungen erhalten möchtest.
+
 Mitglieder entfernen {id="remove-member"}
 : Mitglieder können mit dem Befehl `/clan kick <player>` aus dem Clan entfernt werden.
 
@@ -47,3 +53,7 @@ Mit dem Befehl `/clan disband` kann der Clan-Besitzer seinen Clan auflösen.
 > entfernt.
 >
 {style="warning" title="Achtung"}
+
+> Ein Clan mit mehr als 50 Mitgliedern kann nicht aufgelöst werden.
+>
+{style="note"}

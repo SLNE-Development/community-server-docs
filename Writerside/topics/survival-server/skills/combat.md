@@ -21,7 +21,7 @@ Waffen und Rüstungen verlieren <tooltip term="depends-on-level">`0 % → 50 %
 **Verfügbar ab Level: 1**
 
 </def>
-<def title="Reapers's Fortune" id="reapers-fortune">
+<def title="Reaper's Fortune" id="reapers-fortune">
 
 Erhalte eine <tooltip term="depends-on-level">`0 % → 20 %`</tooltip> Chance, 2x Drops von Monstern zu erhalten.
 
