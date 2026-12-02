@@ -8,7 +8,7 @@
 {style="note"}
 
 1. Um ein Grundstück anzulegen, tippe im Chat den Befehl `/protect` ein.
-2. Nun öffnet sich eine Übersicht und du klickst auf den **Grasblock**.
+2. Nun öffnet sich eine Übersicht und du klickst auf das **grüne Plus (+)**.
    ![claim](plot-menu-creation.png) {border-effect="rounded" thumbnail="false" width="480"}
 3. Danach erhältst du die Möglichkeit zu fliegen und bekommst Redstone-Fackeln in dein Inventar.
    Diese kannst du platzieren, um einen **Bereich abzustecken**.

@@ -13,10 +13,10 @@
 2. Wähle nun das Grundstück aus, auf dem du die Mitglieder bearbeiten möchtest.
    ![select plot](plot-select-plot.png) {border-effect="rounded" thumbnail="false" width="480"}
 
-3. Klicke **links auf den Spielerkopf**.
+3. Klicke links auf das **Mitglieder-Symbol**.
    ![select member](plot-member-menu.png) {border-effect="rounded" thumbnail="false" width="480"}
 
-4. Nun kannst du, wenn du den **Holzblock oben (+)** anklickst, einen Spieler zu deinem ausgewählten Grundstück
+4. Nun kannst du, wenn du das **grüne Plus (+)** unten rechts anklickst, einen Spieler zu deinem ausgewählten Grundstück
    hinzufügen.
    ![add member menu](plot-add-member.png) {border-effect="rounded" thumbnail="false" width="480"}
 
@@ -43,7 +43,7 @@
 
    ![select plot](plot-select-plot.png) {border-effect="rounded" thumbnail="false" width="480"}
 
-3. Klicke **links auf den Spielerkopf**.
+3. Klicke links auf das **Mitglieder-Symbol**.
 
    ![select member](plot-member-menu.png) {border-effect="rounded" thumbnail="false" width="480"}
 

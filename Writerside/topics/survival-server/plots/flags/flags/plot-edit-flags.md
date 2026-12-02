@@ -10,7 +10,7 @@
 2. Wähle nun das Grundstück aus, auf dem du die Flags bearbeiten möchtest.
    ![select plot](plot-select-plot.png) {border-effect="rounded" thumbnail="false" width="480"}
 
-3. Klicke auf die **Rotsteinfackel**.
+3. Klicke auf das **Zahnrad**.
    ![select flags](plot-edit-flags.png) {border-effect="rounded" thumbnail="false" width="480"}
 
 4. Nun kannst du die Flags deines ausgewählten Grundstücks anpassen.\

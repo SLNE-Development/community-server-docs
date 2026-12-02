@@ -6,20 +6,21 @@
    ![shop-myshop](shop-myshop.png) {border-effect="rounded" thumbnail="false" width="480"}
 2. Nun werden alle deine Shops angezeigt. Mit einem Klick auf das **Item** öffnest du den jeweiligen Shop. Hier kannst du
    den Preis anpassen oder das Lager verwalten.
+   ![shop-myshop-list](shop-myshop-list.png) {border-effect="rounded" thumbnail="false" width="480"}
 
 <tabs>
 <tab title="Preise anpassen" id="shop-manage-price">
 
-1. Wenn du den Preis anpassen möchtest, klicke auf den **linken Block ($)**.
+1. Wenn du den Preis anpassen möchtest, klicke auf die **Glocke** links.
    ![shop-edit](shop-edit.png) {border-effect="rounded" thumbnail="false" width="480"}
 2. Nun hast du mehrere Möglichkeiten:
-    - Mit den **Blöcken** links **(-)(-)** und rechts **(+)(+)** kannst du in Einer- oder      
+    - Mit den **Symbolen** links **(-)(-)** und rechts **(+)(+)** kannst du in Einer- oder
       Zehnerschritten den Preis verändern.
-    - Mit dem **Block oben ($)** in der Mitte kannst du einen eigenen Preis eingeben. \
+    - Mit der **Glocke** oben in der Mitte kannst du einen eigenen Preis eingeben. \
       Mit einem Klick auf **Bestätigen** schließt du den Vorgang ab.
-      ![shop-item-price](shop-item-price.png) {border-effect="rounded" thumbnail="false" width="480"}
-3. Klicke anschließend auf den **Block unten**, um den Preis zu übernehmen.
-4. Um den neuen Preis zu speichern, klicke nun auf den **rechten Block**, um den Vorgang abzuschließen.
+      ![shop-edit-price](shop-edit-price.png) {border-effect="rounded" thumbnail="false" width="480"}
+3. Klicke anschließend auf den **grünen Haken** unten rechts, um den Preis zu übernehmen.
+4. Um den neuen Preis zu speichern, klicke nun auf den **grünen Haken** rechts, um den Vorgang abzuschließen.
    ![shop-edit-save](shop-edit-save.png) {border-effect="rounded" thumbnail="false" width="480"}
 
 </tab>
