@@ -18,7 +18,7 @@ Lightblock per <shortcut>Rechtsklick</shortcut> modifizierst.
 
 Zum Abbauen eines Lightblocks ist es notwendig, einen weiteren Lightblock in der Hand zu halten.
 
-**Kosten:** $250$ %main_currency%s pro Lightblock
+**Kosten:** $50$ %main_currency%s pro Lightblock
 
 ## Unsichtbare ItemFrames {id="invisible-itemframes"}
 
@@ -28,7 +28,7 @@ Die unsichtbaren ItemFrames kannst du nach Belieben in deiner Welt anbringen.
 Unsichtbare ItemFrames lassen sich abbauen, verlieren dabei jedoch ihre Unsichtbarkeit und werden
 zu normalen ItemFrames.
 
-**Kosten:** $500$ %main_currency%s pro ItemFrame
+**Kosten:** $100$ %main_currency%s pro ItemFrame
 
 ## Globe-Banner-Vorlage {id="globe-banner-pattern"}
 
@@ -44,4 +44,4 @@ Die Vorlage ist aufgrund der [fehlenden Dorfbewohner](specials.md#no-villagers) 
 Die erworbene Uhr zeigt dir durch einen Klick an, wann der nächste Händler an den Spawns vorbeireist.
 {id="get-trader-clock"}
 
-**Kosten:** $50.000$ %main_currency%s pro Uhr
+**Kosten:** $10.000$ %main_currency%s pro Uhr
