@@ -274,10 +274,13 @@ massenhaft neue Chunks.
 
 <def title="Wieso gibt es keine Teleportation?" id="why-no-teleportation">
 
-Auf dem Server funktioniert die Fortbewegung noch altmodisch wie in Vanilla-Minecraft. Es gibt keine
-Möglichkeit der Teleportation, sondern die Spieler müssen die Strecken z. B. über die von der Community erbauten
-Nether-Highways zurücklegen. Die einzige Ausnahme bildet hier der Übergang zwischen den verschiedenen Servern. Um die Server zu wechseln, musst du jedoch trotzdem immer zurück zum Spawn, um mit dem Schiffskapitän zu sprechen,
-der dich dann an den gewünschten Ort bringt.
+Auf dem Survival-Server funktioniert die Fortbewegung noch altmodisch wie in Vanilla-Minecraft. Es gibt keine
+Möglichkeit der Teleportation. Längere Strecken legst du z. B. über die von der Community erbauten
+Nether-Highways zurück.
+
+Mit `/hub` kannst du den Survival-Server jederzeit verlassen und in die
+[Lobby](how-to-join.md "%click-more-info%") wechseln. Das ist jedoch keine Abkürzung: Wenn du wieder auf den
+Survival-Server gehst, landest du genau dort, wo du ihn verlassen hast.
 
 </def>
 
