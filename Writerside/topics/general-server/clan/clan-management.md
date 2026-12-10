@@ -46,7 +46,7 @@ herabgestuft werden.
 
 ## Clanauflösung {id="clan-dissolution"}
 
-Mit dem Befehl `/clan disband` kann der Clan-Besitzer seinen Clan auflösen.
+Mit dem Befehl `/clan delete` kann der Clan-Besitzer seinen Clan auflösen.
 
 > Nach Eingabe des Befehls muss die Auflösung im Chat manuell bestätigt werden.
 > Sobald die Bestätigung erfolgt, wird der Clan **unwiderruflich** gelöscht und alle Mitglieder
