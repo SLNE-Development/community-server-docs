@@ -8,7 +8,7 @@ Beim Betreten einer Welt erhältst du im Chat eine Übersicht darüber, wie viel
 
 {type="medium"}
 Freundschaftsanfrage senden {id="add-friend-request"}
-: Mit dem Befehl `/friend add <player>` oder `/fa <player>` kannst du einem Spieler eine Freundschaftsanfrage senden.
+: Mit dem Befehl `/friend add <player>`  kannst du einem Spieler eine Freundschaftsanfrage senden.
 
 Freundschaftsanfrage zurückziehen {id="revoke-friend-request"}
 : Mit dem Befehl `/friend revoke <player>` kannst du einem Spieler eine offene Freundschaftsanfrage zurückziehen.
@@ -17,7 +17,7 @@ Freundschaftsanfrage annehmen {id="accept-friend-request"}
 : Mit dem Befehl `/friend accept <player>` kannst du die offene Freundschaftsanfrage von einem Spieler annehmen.
 
 Freundschaftsanfrage ablehnen {id="decline-friend-request"}
-: Mit dem Befehl `/friend decline <player>` kannst du die offene Freundschaftsanfrage von einem Spieler ablehnen.
+: Mit dem Befehl `/friend deny <player>` kannst du die offene Freundschaftsanfrage von einem Spieler ablehnen.
 
 Freundschaftsanfragen auflisten {id="friend-requests"}
 : Mit dem Befehl `/friend requests` kannst du dir alle offenen Freundschaftsanfragen anzeigen lassen, die an dich gesendet wurden.

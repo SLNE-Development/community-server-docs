@@ -12,7 +12,7 @@ Somit kannst du ihm beispielsweise Arme geben oder ihn so aussehen lassen, als o
 
 ## Köpfe {id="heads"}
 
-Mit dem Befehl `/hdb` hast du Zugriff auf ein Menü, in dem sich verschiedene Köpfe befinden, die du
+Mit dem Befehl `/hdb <search> <Suchbegriff>` hast du Zugriff auf ein Menü, in dem sich verschiedene Köpfe befinden, die du
 zum Bauen
 verwenden kannst.
 
