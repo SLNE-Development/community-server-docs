@@ -23,5 +23,5 @@ Clan-Chat {id="clan-chat"}
 : Mit dem Befehl `/clanchat <Nachricht>` (oder kurz `/cc <Nachricht>`) schreibst du im internen Clan-Chat. Diese Nachrichten sind ausschließlich für deine Clan-Mitglieder sichtbar und eignen sich perfekt für interne Absprachen.
 
 Clan-Farbe {id="clan-color"}
-: Mit dem Befehl `/clan options tagcolor foreground <Hex-Code>` passt du die Farbe deines Clan-Tags an. Der Farbcode wird im Hexadezimalformat mit oder ohne dem `#`-Zeichen angegeben (z.B. `#FF0000` oder `FF0000` für Rot).
+: Mit dem Befehl `/clan options tagcolor foreground <Hex-Code>` passt du die Farbe deines Clan-Tags an. Der Farbcode wird im Hexadezimalformat mit oder ohne dem `#`-Zeichen angegeben (z. B. `#FF0000` oder `FF0000` für Rot).
 Dieses Feature steht nur **Clan-Erstellern mit Premium-Status** zur Verfügung.
