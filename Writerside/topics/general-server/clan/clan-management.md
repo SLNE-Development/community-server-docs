@@ -15,7 +15,7 @@ Einladung annehmen oder ablehnen {id="accept-deny-invite"}
 : Eine Einladung nimmst du mit `/clan accept <Clan>` an und lehnst sie mit `/clan deny <Clan>` ab.
 
 Einladungen blockieren {id="block-invites"}
-: Mit dem Befehl `/clan player settings invite <true|false>` legst du fest, ob du Clan-Einladungen erhalten möchtest.
+: Mit dem Befehl `/settings` öffnest du das Einstellungsmenü, in dem du unter dem Punkt „Clan“ einstellen kannst, ob du Clan-Einladungen erhalten möchtest oder nicht.
 
 Mitglieder entfernen {id="remove-member"}
 : Mitglieder können mit dem Befehl `/clan kick <player>` aus dem Clan entfernt werden.
@@ -46,7 +46,7 @@ herabgestuft werden.
 
 ## Clanauflösung {id="clan-dissolution"}
 
-Mit dem Befehl `/clan disband` kann der Clan-Besitzer seinen Clan auflösen.
+Mit dem Befehl `/clan delete` kann der Clan-Besitzer seinen Clan auflösen.
 
 > Nach Eingabe des Befehls muss die Auflösung im Chat manuell bestätigt werden.
 > Sobald die Bestätigung erfolgt, wird der Clan **unwiderruflich** gelöscht und alle Mitglieder
