@@ -15,8 +15,6 @@ zu vervollständigen und das Museum zu füllen.
 Jeder Eintrag muss nur einmal für die gesamte Community gesammelt werden. Sobald alle drei Kategorien vollständig sind,
 ist die Herausforderung erfolgreich abgeschlossen.
 
-<!-- Event-Banner -->
-
 ## Sammeln {id="collecting"}
 
 Die Sammlung ist in drei Kategorien unterteilt: **Items**, **Fortschritte** und **Mobs**.
@@ -69,7 +67,7 @@ du auch, welcher Spieler den Eintrag gesammelt hat.
 
 Deine eigenen Ausstellungsstücke werden für dich mit einem Leuchteffekt hervorgehoben.
 
-<!-- Bild des Museums -->
+![Museum](museum.png)
 
 > Im Museum selbst kannst du keine Items, Fortschritte oder Mobs für das Event sammeln.
 >
@@ -80,7 +78,7 @@ Deine eigenen Ausstellungsstücke werden für dich mit einem Leuchteffekt hervor
 Während des Events wird dir der gemeinsame Sammelfortschritt für alle drei Kategorien direkt im Spiel angezeigt.
 Sobald ein neuer Eintrag gesammelt wird, erhältst du eine Benachrichtigung.
 
-<!-- Bild der Fortschrittsanzeige -->
+![](progress.png)
 
 ### Fehlende Einträge {id="missing-entries"}
 
@@ -98,7 +96,7 @@ Mit den folgenden Befehlen öffnest du eine Übersicht der noch fehlenden Eintr�
 In diesen Menüs kannst du gezielt nach Einträgen suchen. Bei Items kannst du zusätzlich zwischen Blöcken und anderen
 Items filtern. Fortschritte kannst du nach ihren Minecraft-Kategorien filtern.
 
-<!-- Bild des Menüs für fehlende Einträge -->
+![Menü für fehlende Einträge](missing-items.png)
 
 > Schau regelmäßig in die Übersicht der fehlenden Einträge. So findest du schnell heraus, wo du der Community gerade
 > am meisten helfen kannst.
