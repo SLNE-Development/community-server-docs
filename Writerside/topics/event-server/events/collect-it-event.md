@@ -17,12 +17,6 @@ ist die Herausforderung erfolgreich abgeschlossen.
 
 <!-- Event-Banner -->
 
-## Eventzeiten {id="event-times"}
-
-Das Event startet am **Sonntag, den 20.12.2026**.
-
-Die genauen Eventzeiten werden noch bekannt gegeben.
-
 ## Sammeln {id="collecting"}
 
 Die Sammlung ist in drei Kategorien unterteilt: **Items**, **Fortschritte** und **Mobs**.
