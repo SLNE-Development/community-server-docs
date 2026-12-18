@@ -141,13 +141,17 @@ Neben dem gemeinsamen Fortschritt wird auch dein persönlicher Beitrag zur Samml
 `/top mobs`
 : Zeigt dir die Rangliste für Mobs.
 
+## Teleportation und Homes {id="teleportation"}
+
+<include from="util.md" element-id="event-teleportation"></include>
+
 ## Sprachchat {id="voicechat"}
 
 <include from="util.md" element-id="voicechat-available"></include>
 
 ## Regeln {id="rules"}
 
-Bitte mache dich vor der Teilnahme mit den [Serverregeln](rules.md) vertraut.
+<include from="util.md" element-id="no-rules-changed"></include>
 
 ## Häufige Fragen {id="q-a"}
 

@@ -107,13 +107,19 @@ Folgende Gegenstände sind auf dem Survival-Server zusätzlich angelbar:
 
 </snippet>
 
-<snippet id="event-features">
-<tabs>
-<tab title="Teleportation" id="teleportation">
+<snippet id="event-teleportation">
 
 Um dir das Zusammenspiel zu erleichtern, hast du bei diesem Event die Möglichkeit, dich mit `/tpa <player>` zu deinen Freunden zu teleportieren.
 
 Darüber hinaus kannst du dir mit `/sethome` einen Home-Punkt setzen und dich mit `/home` dorthin zurückteleportieren.
+
+</snippet>
+
+<snippet id="event-features">
+<tabs>
+<tab title="Teleportation" id="teleportation">
+
+<include from="util.md" element-id="event-teleportation"></include>
 
 > **Achtung:** Du kannst diese Befehle nur alle 10 Minuten verwenden!
 >
