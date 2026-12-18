@@ -143,7 +143,23 @@ Neben dem gemeinsamen Fortschritt wird auch dein persönlicher Beitrag zur Samml
 
 ## Teleportation und Homes {id="teleportation"}
 
-<include from="util.md" element-id="event-teleportation"></include>
+Damit du dich leichter auf dem Event-Server bewegen und mit anderen Spielern zusammenspielen kannst, stehen dir
+verschiedene Teleportationsbefehle zur Verfügung.
+
+`/spawn`
+: Teleportiert dich zum Spawn. Dort findest du auch das Portal zum Museum.
+
+`/tpa <player>`
+: Sendet dem angegebenen Spieler eine Teleportationsanfrage.
+
+`/tpaccept`
+: Akzeptiert eine eingehende Teleportationsanfrage.
+
+`/sethome`
+: Setzt einen Home-Punkt an deiner aktuellen Position.
+
+`/home`
+: Teleportiert dich zu deinem Home-Punkt.
 
 ## Sprachchat {id="voicechat"}
 
