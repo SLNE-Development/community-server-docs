@@ -177,7 +177,8 @@ Was ist das Ziel des Events? {id="event-goal"}
 vervollständigen.
 
 Wann findet das Event statt? {id="event-date"}
-: Das Event startet am **Sonntag, den 20.12.2026**. Die genauen Eventzeiten werden noch bekannt gegeben.
+: Das Event startet am **Sonntag, den 20.12.2026, um 14:00 Uhr**. Es läuft so lange, bis alle Einträge
+gesammelt wurden.
 
 Welche Version von Minecraft wird benötigt? {id="event-version"}
 : Das Event findet in der Minecraft-Java-Version **26.3** statt. Du kannst auch mit der Version **26.4** teilnehmen.
