@@ -237,4 +237,12 @@
     Das Event findet in der Minecraft-Java-Version 26.3 statt.
   </secondary-label>
 
+  <secondary-label id="collect-it-event-date" name="ab 20.12.2026, 14:00 Uhr" color="blue">
+    Das Event startet am 20.12.2026 um 14:00 Uhr und läuft so lange, bis alle Einträge gesammelt wurden.
+  </secondary-label>
+
+  <secondary-label id="collect-it-event-mc-version" name="26.3" color="purple">
+    Das Event findet in der Minecraft-Java-Version 26.3 statt. Du kannst auch mit der Version 26.4 teilnehmen.
+  </secondary-label>
+
 </labels>
