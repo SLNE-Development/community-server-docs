@@ -20,7 +20,7 @@
         </spotlight>
 
         <secondary>
-           <title>Laufende und bevorstehende Events</title>
+           <title>Laufende Events</title>
             <card href="ca14-event.md" badge="experiment" />
             <card href="collect-it-event.md" badge="search" />
         </secondary>
