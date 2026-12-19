@@ -22,7 +22,7 @@
         <secondary>
            <title>Laufende Events</title>
             <card href="ca14-event.md" badge="experiment" />
-            <card href="collect-it-event.md" badge="search" />
+            <card href="collect-everything.md" badge="search" />
         </secondary>
 
         <misc>
