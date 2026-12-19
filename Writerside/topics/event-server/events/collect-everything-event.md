@@ -2,12 +2,12 @@
 <secondary-label ref="collect-it-event-mc-version"/>
 <secondary-label ref="collect-it-event-date"/>
 
-# Collect-It-Event
+# Collect-Everything-Event
 
 ## Über das Event {id="general-info"}
 
-Beim Collect-It-Event arbeitet die gesamte Community auf ein gemeinsames Ziel hin: **Alle sammelbaren Items,
-Fortschritte und Mobs in Minecraft sammeln.**
+Beim Collect-Everything-Event arbeitet die gesamte Community auf ein gemeinsames Ziel hin: **Alle sammelbaren
+Items, Fortschritte und Mobs in Minecraft sammeln.**
 
 Ob seltene Items, versteckte Fortschritte oder schwer zu findende Mobs: Gemeinsam versucht die Community, die Sammlung
 zu vervollständigen und das Museum zu füllen.
