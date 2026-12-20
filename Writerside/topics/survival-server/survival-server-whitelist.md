@@ -22,6 +22,13 @@ du dem Server `link.castcrafter.de` beitreten und dort deinen Minecraft-Account 
 verknüpfen. So kannst du z. B. ein [Entbannungsticket](support.md#unban-ticket) für deinen Account
 erstellen.
 
+Nach dem Beitreten öffnet sich das Fenster „Account verknüpfen“. Über **„Website öffnen“** gelangst
+du zur Website. Gib deinen Code in das Feld **„Verknüpfungscode“** ein und klicke auf
+**„Verknüpfen“**.\
+Gib nur deinen eigenen Code ein. Eine bestehende Verknüpfung wird ersetzt.
+
+<img src="link-account-dialog.png" alt="Fenster „Account verknüpfen“ mit Eingabefeld für den Verknüpfungscode" style="block" thumbnail="true"/>
+
 </warning>
 
 ## Verbindungsstatus prüfen {id="connection-status"}
