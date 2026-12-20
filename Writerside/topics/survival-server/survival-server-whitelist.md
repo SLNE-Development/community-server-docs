@@ -15,6 +15,22 @@ erforderlich.
 4. **Server betreten:** Sobald beide Accounts erfolgreich miteinander verbunden sind, kannst du den
    Survival-Server direkt betreten.
 
+<warning title="Gebannt? So verknüpfst du deinen Account trotzdem">
+
+Falls du auf dem CastCrafter-Server gebannt bist und dich deshalb nicht verknüpfen kannst, kannst
+du dem Server `link.castcrafter.de` beitreten und dort deinen Minecraft-Account ganz normal
+verknüpfen. So kannst du z. B. ein [Entbannungsticket](support.md#unban-ticket) für deinen Account
+erstellen.
+
+Nach dem Beitreten öffnet sich das Fenster „Account verknüpfen“. Über **„Website öffnen“** gelangst
+du zur Website. Gib deinen Code in das Feld **„Verknüpfungscode“** ein und klicke auf
+**„Verknüpfen“**.\
+Gib nur deinen eigenen Code ein. Eine bestehende Verknüpfung wird ersetzt.
+
+<img src="link-account-dialog.png" alt="Fenster „Account verknüpfen“ mit Eingabefeld für den Verknüpfungscode" style="block" thumbnail="true"/>
+
+</warning>
+
 ## Verbindungsstatus prüfen {id="connection-status"}
 
 Ob dein Account für den Survival-Server freigeschaltet ist, kannst du jederzeit im Kanal [
