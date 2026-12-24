@@ -50,7 +50,7 @@ Folgende zusätzliche Enchantments sind auf dem Server verfügbar:
             </p>
         </td>
         <td>Drops und Erfahrung gehen direkt in dein Inventar.</td>
-        <td>Spitzhacken, Schwerter, Speere, Äxte, Hacken, Scheren, Schaufeln, Bögen, Dreizack und Streitkolben</td>
+        <td>Spitzhacken, Schwerter, Speere, Äxte, Hacken, Scheren, Schaufeln, Bögen, Armbrüste, Dreizack und Streitkolben</td>
         <td>—</td>
         <td>Finden, Verzauberungstisch, Angeln</td>
     </tr>
@@ -67,7 +67,7 @@ Folgende zusätzliche Enchantments sind auf dem Server verfügbar:
         <td>
             <p>Droppt dir <math>\mathrm{level} \cdot 10\,\%</math> mehr Erfahrung</p>
         </td>
-        <td>Spitzhacken, Schwerter, Speere, Äxte, Dreizack, Angel und Streitkolben</td>
+        <td>Spitzhacken, Schwerter, Speere, Äxte, Hacken, Dreizack, Angel und Streitkolben</td>
         <td>Looting, Silk Touch</td>
         <td>Finden, Angeln</td>
     </tr>
@@ -84,9 +84,9 @@ Folgende zusätzliche Enchantments sind auf dem Server verfügbar:
         <td>
             <p>Erhöht die Chance, einen Mob-Kopf zu erhalten, um <math>2\,\%</math> pro Level.</p>
         </td>
-        <td>Schwerter, Speere, Äxte, Bögen, Dreizack und Streitkolben</td>
+        <td>Schwerter, Speere, Äxte, Bögen, Armbrüste, Dreizack und Streitkolben</td>
         <td>Looting</td>
-        <td>Finden, Verzauberungstisch</td>
+        <td>Finden, Angeln</td>
     </tr>
     <tr>
         <td>
@@ -110,7 +110,7 @@ Folgende zusätzliche Enchantments sind auf dem Server verfügbar:
                 <br/>
                 Max. Level: Ⅰ
                 <br/>
-                Legendär
+                Episch
             </p>
         </td>
         <td>Obwohl du nicht geschlafen hast, werden Phantome dich ignorieren.</td>
@@ -132,7 +132,7 @@ Folgende zusätzliche Enchantments sind auf dem Server verfügbar:
             <p>Ermöglicht es dir, alle <math>20</math> Sekunden bis zu <math>\mathrm{level} \cdot 10</math> Blöcke eines Baumes auf einmal abzubauen</p>
         </td>
         <td>Äxte</td>
-        <td>Silk Touch</td>
+        <td>—</td>
         <td>Verzauberungstisch</td>
     </tr>
     <tr>
@@ -170,7 +170,7 @@ Folgende zusätzliche Enchantments sind auf dem Server verfügbar:
     <tr>
         <td>
             <p>
-                <format style="bold">Rocket Rider</format>
+                <format style="bold">Rocket Ride</format>
                 <br/>
                 Max. Level: Ⅲ
                 <br/>

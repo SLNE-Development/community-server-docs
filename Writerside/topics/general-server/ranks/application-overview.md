@@ -100,7 +100,7 @@ Weitere Informationen findest du [hier](doc-contribution.md "Dokumentationsbeitr
 ### Wie bewerbe ich mich? {id="how-to-apply"}
 
 Möchtest du Teil des Teams werden und bei der Weiterentwicklung des Servers helfen?
-Dann melde dich gerne – am besten direkt über ein [Ticket](%tickets_channel%).
+Dann melde dich gerne – am besten direkt über ein [Bewerbungs-Ticket](support.md#application-ticket).
 
 ### Inhalt der Bewerbung {id="application-content"}
 

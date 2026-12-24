@@ -40,7 +40,7 @@ Wie du einen MTR-Test durchführen kannst, ist im folgenden Abschnitt beschriebe
    ```
 3. Starte den MTR-Test mit:
    ```sh
-   mtr -w -c 100 -z play.castcrafter.de
+   sudo mtr -w -c 100 -z play.castcrafter.de
    ```
    Falls du den Voicechat testen willst, ersetze die IP durch **voice.castcrafter.de**.
 4. Markiere das Ergebnis im Terminal, kopiere es mit **CMD + C** und lade es auf eine Seite wie [Pastebin](https://pastebin.com/) hoch (Einstellung: **„Unlisted“**).
@@ -57,7 +57,7 @@ Wie du einen MTR-Test durchführen kannst, ist im folgenden Abschnitt beschriebe
    mtr -w -c 100 -z play.castcrafter.de
    ```
    Falls du den Voicechat testen willst, ersetze die IP durch **voice.castcrafter.de**.
-4. Kopiere das Ergebnis mit **Strg + C** und lade es auf eine Seite wie [Pastebin](https://pastebin.com/) hoch (Einstellung: **„Unlisted“**).
+4. Markiere das Ergebnis, kopiere es mit **Strg + Umschalt + C** und lade es auf eine Seite wie [Pastebin](https://pastebin.com/) hoch (Einstellung: **„Unlisted“**).
 </tab>
 </tabs>
 

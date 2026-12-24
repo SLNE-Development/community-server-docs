@@ -135,8 +135,8 @@ Die folgenden Schritte können dir helfen, das Problem selbst zu beheben.
 
 ## Weitere Hilfe {id="further-help"}
 
-Sollten dir diese Tipps nicht weitergeholfen haben, kontaktiere bitte den Support in
-unserem [Discord](%dc_link%).
+Sollten dir diese Tipps nicht weitergeholfen haben, kontaktiere bitte unseren
+[Support](support.md "%click-more-info%").
 
 Damit wir dir effizient helfen können, füge zudem
 deinen [Client-Log](faq.md#how-to-share-log) an und führe bei Verbindungsproblemen

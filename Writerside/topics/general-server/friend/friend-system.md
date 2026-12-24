@@ -2,7 +2,7 @@
 
 Das Freundschaftssystem ermöglicht es Spielern, direkt im Spiel Verbindungen zu knüpfen. Eine Freundschaft entsteht, sobald eine gesendete Anfrage vom anderen Spieler angenommen wird. Dadurch kannst du jederzeit erkennen, ob deine Freunde online sind.
 
-Beim Betreten einer Welt erhältst du im Chat eine Übersicht darüber, wie viele deiner Freunde sich aktuell dort befinden und ob noch offene Freundschaftsanfragen vorliegen. Zusätzlich wirst du benachrichtigt, sobald ein Freund deine Welt betritt oder verlässt.
+Beim Betreten des Netzwerks erhältst du im Chat eine Übersicht darüber, wie viele deiner Freunde gerade online sind und ob noch offene Freundschaftsanfragen vorliegen. Zusätzlich wirst du benachrichtigt, sobald ein Freund online oder offline geht.
 
 ## Freundschaftsanfrage {collapsible="true" default-state="collapsed" id="friend-request"}
 
@@ -29,7 +29,7 @@ Freundschaft kündigen {id="remove-friend"}
 : Mit dem Befehl `/friend remove <player>` kannst du eine bestehende Freundschaft beenden.
 
 Freundschaften auflisten {id="list-friends"}
-: Mit dem Befehl `/friend list` oder `/fl` kannst du alle deine Freunde auflisten lassen.
+: Mit dem Befehl `/friend list` kannst du alle deine Freunde auflisten lassen.
 Du siehst, ob sie online sind und in welcher Welt sie sich gerade befinden.
 
 Freundschaftsinfo {id="info-friend"}

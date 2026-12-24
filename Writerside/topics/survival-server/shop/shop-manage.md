@@ -9,7 +9,8 @@
    ![shop-myshop-list](shop-myshop-list.png) {border-effect="rounded" thumbnail="false" width="480"}
 3. Über die **Truhe** unten links findest du alle **abgeschlossenen Deals** deiner Shops.
 
-> Den Preis deiner Shops kannst du auch unterwegs über `/shop` anpassen. Das Lager kannst du nur am Spawn bearbeiten.
+> Den Preis deiner Shops kannst du auch unterwegs über `/shop` anpassen. Das Lager kannst du am Spawn bearbeiten. Über
+> deine [Shop-Chest](shop-chest.md "%click-more-info%") kannst du außerdem überall Items einlagern.
 >
 {style="tip"}
 
@@ -61,7 +62,7 @@
    zurückzukehren.
    ![shop-amount-unstore-cancel](shop-amount-unstore-cancel.png) {border-effect="rounded" thumbnail="false" width="480"}
 
-   > Stelle sicher, dass in deinem Inventar genug Platz ist. Andernfalls werden die Items neben dir fallen gelassen und können von anderen Spielern eingesammelt werden.
+   > Stelle sicher, dass in deinem Inventar genug Platz ist. Andernfalls werden die Items neben dir fallen gelassen. Nur du kannst sie einsammeln.
    >
    {style="note"}
 

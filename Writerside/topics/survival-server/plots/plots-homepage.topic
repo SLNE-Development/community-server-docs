@@ -8,8 +8,8 @@
   <section-starting-page id="plots">
     <title>Grundstücke</title>
     <description id="plots-desc">
-      Auf dem Server können Spieler Grundstücke beanspruchen und gestalten. Die Anzahl der beanspruchbaren Blöcke
-      erhöht sich mit der Spielzeit und Grundstücke können durch Platzieren von Redstone-Fackeln definiert werden.
+      Auf dem Server können Spieler Grundstücke beanspruchen und gestalten. Ein Grundstück definierst du durch Platzieren
+      von Redstone-Fackeln und bezahlst es mit %main_currency%s.
     </description>
 
     <spotlight>

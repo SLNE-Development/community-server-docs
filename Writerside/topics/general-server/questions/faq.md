@@ -227,7 +227,8 @@ Modpack-/Instanz-Ordners nach einem Ordner namens `crash-reports`.
 
 <def title="Was tue ich, wenn ein Spieler mich betrügt oder beklaut?" id="player-scam">
 
-Hierzu gibt es auf dem Discord ein Ticketsystem für [Support und Erstattungen](support.md "%click-more-info%").
+Erstelle dafür ein Ticket auf unserer Support-Seite. Alles Weitere erfährst du unter
+[Support und Erstattungen](support.md "%click-more-info%").
 
 </def>
 

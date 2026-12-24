@@ -2,15 +2,16 @@
 <!DOCTYPE vars SYSTEM "https://resources.jetbrains.com/writerside/1.0/vars.dtd">
 <vars>
     <var name="server_ip" value="castcrafter.de"/>
-    <var name="required_game_version" value="26.3"/>
+    <var name="required_game_version" value="26.4.1"/>
     <var name="required_game_version_link"
-         value="https://de.minecraft.wiki/w/26.3"/>
+         value="https://de.minecraft.wiki/w/26.4.1"/>
     <var name="main_currency" value="CastCoin"/>
     <var name="event_coin" value="EventCoin"/>
     <var name="paycheck" value="500"/>
     <var name="paycheck_max_balance" value="100.000"/>
 
     <var name="dc_link" value="https://discord.gg/castcrafter"/>
+    <var name="tickets_link" value="https://ticket.castcrafter.de"/>
     <var name="tickets_channel" value="https://discord.com/channels/133198459531558912/1124438644523012234"/>
     <var name="general_support_channel" value="https://discord.com/channels/133198459531558912/803253717935587408"/>
     <var name="com_info_channel" value="https://discord.com/channels/133198459531558912/1005106900179894333"/>

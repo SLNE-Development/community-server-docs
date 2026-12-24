@@ -13,7 +13,7 @@
 3. Klicke auf das **Namensschild**.
    ![select rename](plot-rename.png) {border-effect="rounded" thumbnail="false" width="480"}
 
-4. Nun kannst du dein Grundstück beliebig umbenennen.\
+4. Nun kannst du dein Grundstück umbenennen.\
    Klicke auf **Umbenennen**, um den Vorgang zu beenden.
    ![select name to rename](plot-rename-confirm.png) {border-effect="rounded" thumbnail="false" width="480"}
 
@@ -22,6 +22,7 @@
    {style="warning"}
 
 > - Das Umbenennen kostet **2.500 %main_currency%s**.
-> - Der Name muss zwischen **3 und 22 Zeichen** lang sein.
+> - Der Name muss zwischen **3 und 22 Zeichen** lang sein.
+> - Erlaubt sind Buchstaben ohne Umlaute und ß, Zahlen, Leerzeichen, Unterstriche und Bindestriche.
 >
 {style="note"}

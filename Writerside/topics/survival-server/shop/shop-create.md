@@ -17,7 +17,7 @@
 5. Klicke anschließend auf den **grünen Haken** unten rechts, um den Preis zu übernehmen.
 6. Klicke zum Schluss im Fenster „Shop erstellen“ auf das **grüne Plus (+)** unten rechts, um den Shop zu erstellen.
 
-> Shops kannst du nur am Spawn erstellen.
+> Shops kannst du nur am Spawn oder über deine [Shop-Chest](shop-chest.md "%click-more-info%") erstellen.
 >
 {style="note"}
 

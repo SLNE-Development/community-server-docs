@@ -27,7 +27,7 @@ Insel aus, erkunde die gefährlichen Weiten und meistere die Herausforderungen j
 : Verlegt deinen OneBlock an deine aktuelle Position. Kann nicht verwendet werden, wenn ein weiterer OneBlock in der Nähe ist.
 
 ## Statistiken {id="stats"}
-Auf der [Stats Website](https://stats.castcrafter.de/) findest du detaillierte Statistiken zu dir und anderen Spielern.
+Auf der [Website](https://server.castcrafter.de/events/oneblock) findest du detaillierte Statistiken zu dir und anderen Spielern.
 
 ## Weiteres {id="other"}
 

@@ -14,7 +14,7 @@ Die Menge der gewonnenen Erfahrung hängt von der Nutzpflanze oder der Tierart a
 Der Farming-Skill bietet dir je nach Level folgende Vorteile:
 
 <deflist>
-<def title="Earthbound Durability" id="earthbound-durability">
+<def title="Earth-Bound Durability" id="earthbound-durability">
 
 Schaufeln und Hacken verlieren <tooltip term="depends-on-level">`0 % → 50 %`</tooltip> weniger Haltbarkeit.
 

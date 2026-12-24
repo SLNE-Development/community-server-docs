@@ -25,8 +25,8 @@ Zum Abbauen eines Lightblocks ist es notwendig, einen weiteren Lightblock in der
 Die unsichtbaren ItemFrames kannst du nach Belieben in deiner Welt anbringen.
 {id="get-invisible-itemframes"}
 
-Unsichtbare ItemFrames lassen sich abbauen, verlieren dabei jedoch ihre Unsichtbarkeit und werden
-zu normalen ItemFrames.
+Unsichtbare ItemFrames lassen sich wieder abbauen. Sie bleiben dabei unsichtbar, sodass du sie erneut
+verwenden kannst.
 
 **Kosten:** $100$ %main_currency%s pro ItemFrame
 

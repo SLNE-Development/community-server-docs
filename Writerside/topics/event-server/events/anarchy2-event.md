@@ -14,7 +14,7 @@ gleichzeitig auf der Welt spielen. Das Ziel ist es, so lange wie möglich zu üb
 Am 7. Tag startet das Finale, bei dem der letzte überlebende Spieler gewinnt.
 
 ## Statistiken {id="stats"}
-Auf der [Stats Website](https://stats.castcrafter.de/) findest du detaillierte Statistiken zu dir und anderen Spielern.
+Auf der [Website](https://server.castcrafter.de/events/anarchy2) findest du detaillierte Statistiken zu dir und anderen Spielern.
 
 ## Zusätzliche Regeln {id="rules"}
 

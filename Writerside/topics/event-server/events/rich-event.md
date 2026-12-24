@@ -17,7 +17,7 @@ Ob durch Farmen, Handeln oder das Entdecken **wertvoller Ressourcen** – jeder 
 <include from="util.md" element-id="no-rules-changed" />
 
 ## Statistiken {id="stats"}
-Auf der [Stats Website](https://stats.castcrafter.de/) findest du detaillierte Statistiken zu dir und anderen Spielern.
+Auf der [Website](https://server.castcrafter.de/events/richestplayer) findest du detaillierte Statistiken zu dir und anderen Spielern.
 
 ## Weiteres {id="other"}
 

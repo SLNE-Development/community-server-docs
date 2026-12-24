@@ -209,10 +209,10 @@ Beispiel:
 ```bash
 docker run --rm -v "$PWD":/opt/sources \
   -e SOURCE_DIR=/opt/sources \
-  -e MODULE_INSTANCE=Writerside/hi \
+  -e MODULE_INSTANCE=Writerside/ccs \
   -e OUTPUT_DIR=/opt/sources/output \
   -e RUNNER=other \
-  jetbrains/writerside-builder:2025.04.8412
+  jetbrains/writerside-builder:2026.11.0531
 ```
 
 Wenn der Build nicht ausgeführt werden kann, prüfe die geänderten Dateien manuell auf offensichtliche Markdown-, XML- und Writerside-Fehler.

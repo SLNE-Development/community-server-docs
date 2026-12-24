@@ -5,7 +5,8 @@
 
 Der Server bietet die Möglichkeit, Karten vor weiteren Kopien zu schützen.
 
-Lege hierzu deine Karte mit einer Glasscheibe in einen Kartentisch.
+Lege hierzu deine Karte mit einer Glasscheibe in einen Kartentisch. Damit sperrst du sie wie in Vanilla-Minecraft. Lege die
+gesperrte Karte dann noch einmal mit einer Glasscheibe in den Kartentisch, um sie vor Kopien zu schützen.
 
 ![Kopiergeschützte Karte](anti-copy-maps.png)
 
@@ -37,10 +38,10 @@ sobald du eine der beiden anklickst.
 
 ## Amboss-Verwendungen {id="anvil-uses"}
 
-Dieses Feature gibt dir genau an, wie oft ein bestimmtes Item bereits im Amboss verwendet wurde – sei es zum Umbenennen, Reparieren oder Verzaubern.
+Dieses Feature gibt dir genau an, wie oft ein bestimmtes Item bereits im Amboss verwendet wurde – sei es zum Reparieren oder Verzaubern.
 
-- Jedes Mal, wenn du ein Item im Amboss umbenennst oder verzauberst, wird die Anzahl der Anvil Uses um eins erhöht.
-- Diese Zahl wird direkt unter dem Namen des Items angezeigt, sodass du immer im Blick hast, wie oft dein Item bereits bearbeitet wurde.
+- Jedes Mal, wenn du ein Item im Amboss reparierst oder verzauberst, wird die Anzahl der Anvil Uses um eins erhöht. Wenn du es nur umbenennst, bleibt sie gleich.
+- Diese Zahl wird unten in der Beschreibung des Items angezeigt, sodass du immer im Blick hast, wie oft dein Item bereits bearbeitet wurde.
 
 ![Anzeige der Amboss-Verwendungen](anviluse.png)
 
@@ -62,7 +63,8 @@ in der Spielerliste als auch im Nametag im Spiel angezeigt.
 ![Spieler ohne aktiven Livestream](livestream-display-player-not-streaming.png){style="block"}
 ![Spieler mit aktivem Livestream](livestream-display-player-streaming.png){style="block"}
 
-Der Minecraft-Account muss mit dem Twitch-Account über `/link twitch` verknüpft sein.
+Dafür müssen dein Minecraft-Account und dein Twitch-Account in der
+[Account-Verwaltung](https://auth.castcrafter.de/account?tab=accounts) verknüpft sein.
 {id="livestream-display-warning"}
 
 ### Vorteile der Livestream-Status-Anzeige {id="livestream-display-benefits"}

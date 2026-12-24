@@ -46,7 +46,7 @@ Wenn du ein Grundstück nicht mehr brauchst, kannst du es verkaufen.
 2. Wähle das Grundstück aus, das du verkaufen möchtest.
 3. Klicke auf den **Smaragd** und bestätige den Verkauf mit **Verkaufen**.
 
-Du erhältst **65 %** des Kaufpreises zurück.
+Du erhältst **65 %** des Grundstückspreises zurück. Der Strukturzuschlag wird nicht erstattet.
 
 > Der Verkauf kann nicht rückgängig gemacht werden.
 >

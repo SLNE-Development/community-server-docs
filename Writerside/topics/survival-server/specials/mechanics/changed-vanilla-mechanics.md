@@ -98,7 +98,7 @@
     </tr>
     <tr id="ticks-per-hopper-transfer">
         <td>Trichter Transfer</td>
-        <td><math>1</math></td>
+        <td><math>8</math></td>
         <td><math>8</math></td>
         <td>Die Anzahl der Ticks, die zwischen den Bewegungen von Gegenständen in einem Trichter vergehen.</td>
     </tr>
@@ -131,7 +131,7 @@
 <table style="both" id="entity-activation-range-def">
     <tr>
         <td>Einstellung</td>
-        <td>Vanilla</td>
+        <td>Paper-Standard</td>
         <td>Community-Server</td>
         <td>Beschreibung</td>
     </tr>
@@ -169,54 +169,15 @@ verschmelzen.
     </tr>
     <tr id="merge-radius-item">
         <td>Items</td>
-        <td><math>2.5</math></td>
+        <td><math>0.5</math></td>
         <td><math>3.5</math></td>
         <td>Der Radius, in dem mehrere kleinere Stacks von Items zu einem größeren verschmelzen.</td>
     </tr>
     <tr id="merge-radius-xp">
         <td>XP</td>
-        <td><math>3</math></td>
+        <td><math>0.5</math></td>
         <td><math>5</math></td>
         <td>Der Radius, in dem mehrere kleinere Stacks von XP zu einem größeren verschmelzen.</td>
-    </tr>
-</table>
-
-## DAB (Distance Activation Brain) {id="dab" collapsible="true"}
-
-DAB (Distance Activation Brain) ist eine fortschrittliche Serveroptimierung, die speziell dafür
-entwickelt wurde, die
-Leistung von Minecraft-Servern zu verbessern. Diese Funktion beeinflusst, wie häufig die
-„Gehirn-Ticks“ von bestimmten
-Entitäten ausgeführt werden. Gehirn-Ticks sind für die Ausführung der KI und für Verhaltensmuster
-von Entitäten wie
-z. B. das Bewegen, Angreifen oder Essen verantwortlich. Diese Ticks sind jedoch sehr
-ressourcenintensiv und werden daher durch DAB effizienter gestaltet.
-
-<table style="both">
-    <tr>
-        <td>Einstellung</td>
-        <td>Wert</td>
-        <td>Beschreibung</td>
-    </tr>
-    <tr>
-        <td>Startdistanz</td>
-        <td><math>12</math> Blöcke</td>
-        <td>Definiert die Distanz in Blöcken, bis zu der DAB <format style="bold">nicht</format> aktiv ist. Das bedeutet, dass Entitäten,
-        die sich näher als <math>12</math> Blöcke an einem Spieler befinden, normal agieren und ihre Gehirn-Ticks nicht durch
-        DAB beeinflusst werden.</td>
-    </tr>
-    <tr>
-        <td>Maximale Tick-Frequenz</td>
-        <td><math>20</math> Ticks</td>
-        <td>Legt die maximale Tick-Frequenz fest. Egal, wie die Berechnung ausfällt, eine Entität wird nicht seltener als
-        einmal alle <math>20</math> Ticks (entspricht etwa einer Sekunde im Spiel) aktualisiert. Dies stellt sicher, dass Entitäten
-        auch in weiterer Entfernung eine grundlegende Aktivität beibehalten.</td>
-    </tr>
-    <tr>
-        <td>Aktivierungsdistanz-Modifikator</td>
-        <td><math>8.0</math></td>
-        <td>Dieser Wert steuert, wie die Entfernung zum Spieler die Tick-Frequenz der Entität beeinflusst. Je höher der Wert,
-        desto schneller werden die Gehirn-Ticks ausgeführt.</td>
     </tr>
 </table>
 
@@ -423,7 +384,7 @@ ressourcenintensiv und werden daher durch DAB effizienter gestaltet.
     <tr>
         <td>Wasser Ambient</td>
         <td><math>32</math></td>
-        <td>N/A</td>
+        <td><math>64</math></td>
         <td><math>28</math></td>
         <td>N/A</td>
     </tr>

@@ -23,6 +23,6 @@
 >
 {style="note"}
 
-> Stelle sicher, dass in deinem Inventar genug Platz ist. Andernfalls werden die Items neben dir fallen gelassen und können von anderen Spielern eingesammelt werden.
+> Stelle sicher, dass in deinem Inventar genug Platz ist. Andernfalls werden die Items neben dir fallen gelassen. Nur du kannst sie einsammeln.
 >
 {style="note"}

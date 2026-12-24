@@ -16,7 +16,7 @@ Mojang or Microsoft. Responsibility for the server and its contents rests solely
 CastCrafter Community Team and its designated administrators.
 
 > For inquiries, support, or more information, please open a support ticket
-> in [#tickets](%tickets_channel%) on our [Discord server](%dc_link%).
+> on our [support page](%tickets_link%).
 >
 
 ## Compliance with Minecraft Usage Guidelines {switcher-key="English"}
@@ -44,8 +44,8 @@ Microsoft, ist von diesen nicht gebilligt oder gesponsert und wird auch nicht mi
 Verbindung gebracht. Die Verantwortung für den Server und seine Inhalte liegt ausschließlich beim
 CastCrafter Community-Team und seinen benannten Administratoren.
 
-> Für Anfragen, Unterstützung oder weitere Informationen öffne bitte ein Support-Ticket im
-> Kanal [#tickets](%tickets_channel%) auf unserem [Discord-Server](%dc_link%).
+> Für Anfragen, Unterstützung oder weitere Informationen erstelle bitte ein Ticket auf unserer
+> [Support-Seite](%tickets_link%).
 >
 
 ## Einhaltung der Minecraft-Nutzungsrichtlinien {switcher-key="Deutsch"}

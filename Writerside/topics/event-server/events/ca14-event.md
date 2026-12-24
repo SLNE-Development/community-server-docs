@@ -42,7 +42,7 @@ Bei der Erstellung deines Grundstücks wird automatisch ein Home-Punkt gesetzt. 
 dorthin zurückkehren. Du möchtest nicht allein bauen? Dann erteile anderen Spielern mit `/trust <Spieler>` Baurechte
 auf deinem Grundstück. So könnt ihr eure Ideen gemeinsam umsetzen.
 
-Das genaue Datum und die Laufzeit des Events werden noch bekannt gegeben. Du kannst während der gesamten Laufzeit
+Das Event läuft seit dem 08.11.2026. Das Enddatum wird noch bekannt gegeben. Du kannst während der gesamten Laufzeit
 jederzeit einsteigen und ein Grundstück beanspruchen.
 
 ## Entdecke die Ideen der Community {id="discover-and-like"}

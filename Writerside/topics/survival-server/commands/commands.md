@@ -11,10 +11,10 @@ Folgende Befehle kannst du auf dem Server verwenden:
 
     Die Privatnachrichten können über das Einstellungsmenü in der [Lobby](how-to-join.md "%click-more-info%") deaktiviert werden.
 
-`/ignore <player>` {id="ignore"}
+`/ignore add <player>` {id="ignore"}
 :   Blockiert den angegebenen Spieler im Chat.
 
-    Um einen Spieler wieder freizugeben, gib den Befehl erneut ein.
+    Mit `/ignore remove <player>` gibst du den Spieler wieder frei. Mit `/ignore list` siehst du alle Spieler, die du blockiert hast.
 
 ## Informationen {id="survival-server-information-commands"}
 

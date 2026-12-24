@@ -184,7 +184,7 @@ Kann ich auch später einsteigen? {id="event-join-later"}
 : Ja, du kannst jederzeit teilnehmen.
 
 Wo reiche ich mein Projekt ein? {id="event-submit"}
-: Die Einreichung erfolgt über das [Online-Formular](https://www.wissenschaftsjahr.de/2025/aktionen/minecraft/minecraft-anmeldung).
+: Die Einreichung erfolgte über ein Online-Formular, das nicht mehr verfügbar ist.
 
 Was passiert, wenn ich gegen die Regeln verstoße? {id="event-rules"}
 : Regelverstöße werden ernst genommen und können zum dauerhaften Ausschluss vom gesamten Server

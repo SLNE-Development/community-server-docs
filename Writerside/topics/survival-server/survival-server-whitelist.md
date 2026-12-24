@@ -11,7 +11,8 @@ erforderlich.
 2. **Accounts verknüpfen:** Öffne
    die [Account-Verwaltung](https://auth.castcrafter.de/account?tab=accounts) und melde dich an.
 3. **Discord und Minecraft verbinden:** Verknüpfe dort deinen Discord-Account und deinen
-   Minecraft-Account.
+   Minecraft-Account. Für Minecraft bekommst du einen Befehl mit einem Code. Gib ihn innerhalb von
+   10 Minuten auf dem CastCrafter-Server ein: `/link <Code>`.
 4. **Server betreten:** Sobald beide Accounts erfolgreich miteinander verbunden sind, kannst du den
    Survival-Server direkt betreten.
 

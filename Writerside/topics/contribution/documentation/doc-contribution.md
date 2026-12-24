@@ -3,7 +3,7 @@
 ## Voraussetzungen
 
 - einen [GitHub-Account](https://github.com)
-- [Writerside](https://www.jetbrains.com/de-de/writerside/download/#section=windows)
+- eine JetBrains-IDE mit dem Plugin [Writerside](https://plugins.jetbrains.com/plugin/20158-writerside)
 - Kenntnisse im Erstellen von Pull- und Merge-Requests
 - die Fähigkeit, fehlerfrei, übersichtlich und verständlich zu schreiben
 

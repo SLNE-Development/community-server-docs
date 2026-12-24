@@ -6,7 +6,7 @@ An jedem <tooltip term="Wochenende">Wochenende</tooltip> findet um **20:00 Uhr**
 statt, das $20$ Minuten dauert.
 
 Während dieses Events besteht eine erhöhte Chance auf Mending, Soulbound, Totems sowie weitere
-[Trödel- und Schatzfänge](https://minecraft.wiki/w/Fishing).
+[Schatzfänge](https://minecraft.wiki/w/Fishing).
 Hierzu bekommst du den **Glückseffekt**.
 
 ## Mining-Event {id="mining-event"}

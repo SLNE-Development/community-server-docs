@@ -1,6 +1,7 @@
 # Economy-System
 
-Geld erhältst du ausschließlich über den PayCheck.
+Wenn du den Survival-Server zum ersten Mal betrittst, erhältst du einmalig $5.000$ %main_currency%s.
+Danach erhältst du neues Geld ausschließlich über den PayCheck.
 Auf diese Weise ist der Wert des Geldes immer an einen festen Faktor gebunden: Spielzeit.
 Somit wird eine massenhafte Inflation verhindert und ein dynamisches Marktsystem geschaffen,
 in dem die Spieler den Wert der Ressourcen selbst festlegen können.
